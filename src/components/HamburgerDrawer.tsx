@@ -22,6 +22,7 @@ import {
   Bot,
   Sparkles,
   BookOpen,
+  Code2,
 } from 'lucide-react';
 import type { User } from 'firebase/auth';
 
@@ -38,6 +39,7 @@ export type FeatureTab =
   | 'tools'
   | 'dinacharya'
   | 'corners'
+  | 'medicos_code'
   | 'cloud';
 
 interface HamburgerDrawerProps {
@@ -90,6 +92,7 @@ export const HamburgerDrawer: React.FC<HamburgerDrawerProps> = ({
     { id: 'tools' as FeatureTab, label: 'Tools', icon: Wrench },
     { id: 'dinacharya' as FeatureTab, label: 'Habit Tracker (DinCharya & Ritu)', icon: Activity },
     { id: 'corners' as FeatureTab, label: 'Journal', icon: BookOpen },
+    { id: 'medicos_code' as FeatureTab, label: 'Code (Medicos Area)', icon: Code2 },
   ];
 
   return (

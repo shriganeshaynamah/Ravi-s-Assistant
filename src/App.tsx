@@ -59,6 +59,7 @@ import { JourneyCornersView } from './components/JourneyCornersView';
 import { CloudSyncModal } from './components/CloudSyncModal';
 import { FloatingAIAssistant } from './components/FloatingAIAssistant';
 import { RaviAssistantView } from './components/RaviAssistantView';
+import { MedicosCodeExplorerView } from './components/MedicosCodeExplorerView';
 import { PWASplashScreen } from './components/PWASplashScreen';
 import { OfflineIndicator } from './components/PWAInstallButton';
 import {
@@ -94,6 +95,7 @@ export default function App() {
           'tools',
           'dinacharya',
           'corners',
+          'medicos_code',
         ].includes(tab)
       ) {
         return tab;
@@ -685,6 +687,10 @@ export default function App() {
             onDeleteEntry={(id) => setJournalEntries((prev) => prev.filter((e) => e.id !== id))}
             isDark={isDark}
           />
+        )}
+
+        {activeFeature === 'medicos_code' && (
+          <MedicosCodeExplorerView isDark={isDark} />
         )}
       </main>
 
